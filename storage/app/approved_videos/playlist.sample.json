@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "date_from": "2026-06-01",
+  "date_to": "2026-06-30",
+  "generated_at": "2026-06-09T12:00:00+03:00",
+  "screens": [
+    {
+      "screen_id": 12,
+      "screen_name": "Главный вход",
+      "screen_slug": "glavnyy-vhod",
+      "folder": "12-glavnyy-vhod",
+      "videos": [
+        {
+          "file": "promo_sale.mp4",
+          "original_name": "Летняя распродажа.mp4",
+          "duration_sec": 15,
+          "width_px": 1920,
+          "height_px": 1080,
+          "fps": 25,
+          "codec": "H264",
+          "approved_at": "2026-06-08T14:30:00+03:00"
+        }
+      ]
+    },
+    {
+      "screen_id": 7,
+      "screen_name": "Атриум",
+      "screen_slug": "atrium",
+      "folder": "7-atrium",
+      "videos": [
+        {
+          "file": "brand_clip.mp4",
+          "original_name": "Ролик бренда.mp4",
+          "duration_sec": 30,
+          "width_px": 3840,
+          "height_px": 2160,
+          "fps": 30,
+          "codec": "H264",
+          "approved_at": "2026-06-08T16:00:00+03:00"
+        }
+      ]
+    }
+  ]
+}

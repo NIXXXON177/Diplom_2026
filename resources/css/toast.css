@@ -1,0 +1,36 @@
+.toast {
+    position: relative;
+    overflow: hidden;
+}
+
+.toast-enter {
+    transform: translateX(0) !important;
+    opacity: 1 !important;
+}
+
+.toast-exit {
+    transform: translateX(100%) !important;
+    opacity: 0 !important;
+}
+
+#toast-container {
+    pointer-events: none;
+}
+
+#toast-container .toast {
+    pointer-events: auto;
+}
+
+@media (max-width: 640px) {
+    #toast-container {
+        top: 1rem;
+        right: 1rem;
+        left: 1rem;
+        max-width: none;
+    }
+    
+    #toast-container .toast {
+        min-width: auto;
+        max-width: none;
+    }
+}
